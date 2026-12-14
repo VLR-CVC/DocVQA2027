@@ -17,7 +17,6 @@ This repository will host the dataset release, evaluation code and baselines.
 | 2027-03-01 | Test set available on the evaluation server |
 | 2027-04-01 | Competition results deadline |
 | 2027-04-17 | Initial competition report due |
-| 2027-05-04 | Camera-ready paper due |
 | 2027-06-01 | Winners announced |
 
 ## Organisers
