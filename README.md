@@ -21,4 +21,4 @@ This repository will host the dataset release, evaluation code and baselines.
 
 ## Organisers
 
-[Vision, Language and Reading (VLR) group](https://vlr.ai), Computer Vision Center and Universitat Autònoma de Barcelona.
+[Vision, Language and Reading (VLR) group](https://www.vlr.ai), Computer Vision Center and Universitat Autònoma de Barcelona.
