@@ -20,12 +20,38 @@
 
 
     <section>
-      <h2>About</h2>
+      <h2>Twelve visual languages</h2>
       <p>
-        Documents communicate in many <em>visual languages</em>: text and tables, but also maps, engineering drawings, architectural plans, assembly diagrams, comics, musical scores, schematics and scientific notation. DocVQA2027 evaluates whether multimodal systems can understand information expressed in these visual languages, spread across long, multi-document contexts.
+        Documents communicate in many <em>visual languages</em>: text and tables, but also maps, engineering drawings, architectural plans, assembly diagrams, comics, musical scores, schematics and scientific notation. DocVQA2027 asks whether multimodal systems can read information expressed in each of them.
       </p>
+      <figure>
+        <a href="figures/teaser_mosaic.svg"><img src="figures/teaser_mosaic.svg" alt="Mosaic of twelve document pages, one per visual language: prose and layout, tables, charts and plots, composite layouts, maps, engineering drawings, architectural plans, assembly diagrams, sequential art, music notation, schematics and flowcharts, scientific notation." loading="lazy"></a>
+        <figcaption>One page from each of the twelve visual languages covered by the test set.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Bundles of related documents</h2>
       <p>
-        Each question is posed against a fixed bundle of related documents, from one long document to tens of documents and hundreds of pages. Systems are scored on answer accuracy, evidence attribution and abstention, and report the resources they use, so full-context, retrieval-augmented and agentic approaches can be compared on accuracy–cost Pareto fronts.
+        Each question is posed against a fixed <em>bundle</em> of related documents, from one long document to tens of documents and hundreds of pages. <strong>Series bundles</strong> hold documents of one class related by construction: a company&rsquo;s annual filings, a map series of one region, the drawing set of one assembly. <strong>Dossier bundles</strong> hold documents of different classes about one subject, such as the plans, specification and permit of a building, and are the main source of questions that combine visual languages. Because all documents in a bundle are related, every answer is checked to be unique within the whole bundle.
+      </p>
+      <figure>
+        <a href="figures/bundles.svg"><img src="figures/bundles.svg" alt="Three validation bundles shown as stacks of document pages." loading="lazy"></a>
+        <figcaption>Three validation bundles. Top: a series of 12 USGS topographic maps of Smithsburg, MD, from 1909 to 1994 and at scales from 1:24k to 1:250k. Middle: a series of 26 CAD drawings (43 pages) of one computer case. Bottom: a dossier on the Cape Arago Lighthouse, Oregon, with HABS measured drawings, the NRHP nomination form and two USGS maps of the site, 47 pages in total. Each stack is one document.</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>An example question</h2>
+      <p>
+        Questions are written the way a person with a real need would ask them, and answering often means finding the right document among look-alikes, then following the references the documents themselves make. Every question comes with its evidence pages and a short reasoning trace.
+      </p>
+      <figure>
+        <a href="figures/teaser_question.svg"><img src="figures/teaser_question.svg" alt="Example question over an engineering bundle of 15 Apollo optical-unit drawings: the cable clamp, part 2012510, is located via the trunnion drive gearbox drawing, its parts list (item 36) and balloon 36, giving the answer zone 5E." loading="lazy"></a>
+        <figcaption>A question over an engineering bundle of 15 drawings (36 sheets). The answer, zone 5E, needs the right drawing (not its shaft-drive look-alike), its parts list, and the balloon that points to the part.</figcaption>
+      </figure>
+      <p>
+        Systems submit an answer and its evidence pages, and are scored on answer accuracy, evidence attribution and abstention. They also report the resources they use, so full-context, retrieval-augmented and agentic approaches can be compared on accuracy&ndash;cost Pareto fronts.
       </p>
     </section>
 

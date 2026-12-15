@@ -79,3 +79,14 @@ footer {
   main { padding-top: 32px; }
   h1 { font-size: 2rem; }
 }
+
+figure { margin: 20px 0 0; }
+figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+figcaption { margin-top: 8px; color: var(--muted); font-size: 0.875rem; line-height: 1.5; }
